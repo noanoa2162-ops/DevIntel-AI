@@ -1,7 +1,7 @@
 [project]
 name = "agentic-docs-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Event-driven RAG engine for querying agent-generated project documentation"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
