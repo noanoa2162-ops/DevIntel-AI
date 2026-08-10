@@ -1,10 +1,10 @@
 # DevIntel AI
 
-An event-driven RAG system for querying project documentation created by AI coding tools.
+An event-driven RAG system for querying software project documentation.
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![LlamaIndex](https://img.shields.io/badge/LlamaIndex-Workflow-6B46C1)](https://www.llamaindex.ai/)
-[![Tests](https://github.com/noanoa2162-ops/DevIntel-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/noanoa2162-ops/DevIntel-AI/actions/workflows/tests.yml)
+[![Tests](https://github.com/noanoa2162-ops/devintel-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/noanoa2162-ops/devintel-ai/actions/workflows/tests.yml)
 
 ## Overview
 
@@ -63,7 +63,7 @@ Confidence check     Filter by type/keyword
 ## Project Structure
 
 ```text
-DevIntel-AI/
+devintel-ai/
 ├── main.py                 # Gradio entry point
 ├── workflow.py             # Event-driven orchestration
 ├── rag_engine.py           # Semantic retrieval and synthesis
@@ -89,8 +89,8 @@ DevIntel-AI/
 ### Installation
 
 ```bash
-git clone https://github.com/noanoa2162-ops/DevIntel-AI.git
-cd DevIntel-AI
+git clone https://github.com/noanoa2162-ops/devintel-ai.git
+cd devintel-ai
 uv sync
 ```
 
